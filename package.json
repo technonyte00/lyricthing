@@ -1,0 +1,13 @@
+{
+  "name": "musixmatch-vercel",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "api/lyric.ts",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "node-fetch": "^3.4.0"
+  }
+}
